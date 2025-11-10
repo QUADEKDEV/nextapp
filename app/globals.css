@@ -23,4 +23,33 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+ overflow-x: hidden;
+}
+nav li{
+  padding:20px;
+  border-radius: 20px;
+}
+nav>ul>li:hover{
+  background-color:rgb(248,248,248);
+  cursor:context-menu;
+}
+
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.scroll {
+  animation: scroll 15s linear infinite;
+}
+@theme{
+  --color-primary:#00ff00;
+  --color-secondary:#cccccc;
+  --color-hover:#EFEFEF;
+  --shadow-shadownav:10px 10px blue;
 }
